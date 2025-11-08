@@ -101,7 +101,7 @@ PAGE_HTML = '''
   <style>
     label { color: white; }
     body {
-      background-image: url('https://i.ibb.co/2XxDZGX/7892676.png');
+      background-image: url('https://i.ibb.co/jkmXPnks/IMG-20251108-WA0018.jpg');
       background-size: cover;
       background-repeat: no-repeat;
       color: white;
@@ -256,5 +256,6 @@ PAGE_HTML = '''
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5040)
         
+
 
 
